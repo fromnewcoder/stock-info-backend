@@ -19,7 +19,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-DB_PATH = "/root/.openclaw/workspace/sse_data.db"
+DB_PATH = "/root/.openclaw/workspace/sse-backend/sse_data.db"
 
 
 def row_to_dict(row, cols):
